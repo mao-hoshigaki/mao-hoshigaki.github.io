@@ -32,6 +32,27 @@ const GOODS = [
   },
   {
     shop: 'suzuri',
+    name: '守れ！舞い降りたマオ目印チャーム（モーテル）',
+    price: '¥990',
+    img: 'images/舞い降りたマオ目印チャーム（モーテル）.webp',
+    url: 'https://suzuri.jp/Mao_Hoshigaki/21677694/acrylic-umbrella-marker-motel-kanikan-for-shop/50mm/aurora',
+  },
+  {
+    shop: 'suzuri',
+    name: 'お花畑で守れ！マオ目印チャーム（四角）',
+    price: '¥935',
+    img: 'images/お花畑マオ目印チャーム（四角）.webp',
+    url: 'https://suzuri.jp/Mao_Hoshigaki/21677909/acrylic-umbrella-marker-square-kanikan-for-shop/30mm/aurora',
+  },
+  {
+    shop: 'suzuri',
+    name: 'お花畑で守れ！マオ目印チャーム（丸）',
+    price: '¥880',
+    img: 'images/お花畑マオ目印チャーム（丸）.webp',
+    url: 'https://suzuri.jp/Mao_Hoshigaki/21677909/acrylic-umbrella-marker-round-kanikan-for-shop/30mm/clear',
+  },
+  {
+    shop: 'suzuri',
     name: '舞い降りたまお ステッカー',
     price: '¥842',
     img: 'images/舞い降りたまおステッカー.png.webp',
